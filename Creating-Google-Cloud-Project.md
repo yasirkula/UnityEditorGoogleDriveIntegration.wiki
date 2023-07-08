@@ -3,7 +3,7 @@ This plugin communicates with the Google Drive™ servers using the official [Go
 To get your own API keys:
 
 - [Create your own Google Cloud Project](https://developers.google.com/workspace/guides/create-project#create_a_new_google_cloud_platform_gcp_project)
-- [Enable the following APIs for your project](https://developers.google.com/workspace/guides/create-project#enable-api) from the **APIs & Services-Library** page:
+- [Enable the following APIs for your project](https://developers.google.com/workspace/guides/enable-apis) from the **Product Library** page:
   - Google Drive API
   - Drive Activity API
   - Google People API
