@@ -5,7 +5,7 @@ To get your own API keys:
 - [Create your own Google Cloud Project](https://developers.google.com/workspace/guides/create-project#create_a_new_google_cloud_platform_gcp_project)
 - [Enable the following APIs for your project](https://developers.google.com/workspace/guides/enable-apis) from the **Product Library** page:
   - Google Drive API
-  - Drive Activity API
+  - Google Drive Activity API
   - Google People API
 - From the **APIs & Services-OAuth consent screen** page, set up your project's consent screen. I've set my *User Type* to *External* which allows 100 testers (users) to use the plugin with my credentials. The information you provide in this consent screen will appear while authorizing the plugin read-only access to Drive™. In the second page of the consent screen setup, add the following scopes to your project:
   - `.../auth/userinfo.profile`
